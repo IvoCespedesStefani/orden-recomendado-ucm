@@ -1,0 +1,38 @@
+/* Tarjetas, badges, filtros, alertas, progreso y modal */
+progress{display:block;width:100%;height:6px;accent-color:var(--rojo)}
+.primario{background:var(--rojo);border-color:var(--rojo)}
+.primario:hover{background:var(--rojo2)}
+input[type=search]{width:100%}
+details{margin-top:.6rem;background:var(--s1);border-radius:8px;padding:.7rem}
+fieldset{border:0;margin:.7rem 0}
+fieldset,.selects,.toggles{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;align-items:center}
+fieldset label,.toggles label{display:flex;gap:.35rem;align-items:center}
+.selects label{display:grid;font-size:.85rem;color:var(--gris)}
+.toggles{margin-top:.8rem}
+.card{background:var(--s1);border:1px solid var(--borde);border-left:4px solid var(--rojo);border-radius:8px;padding:.9rem;display:flex;flex-direction:column;gap:.5rem;scroll-margin:130px}
+.card.opcional{border-left-color:var(--gris)}
+.card.visto{opacity:.55}
+.card.destacada{outline:3px solid var(--oro);background:var(--s2)}
+.head{display:flex;gap:.6rem;align-items:center}
+.head h3{font-size:1.35rem}
+.num{color:var(--rojo-claro);font:700 1.5rem 'Barlow Condensed',sans-serif}
+.meta,.extra{color:var(--gris);font-size:.9rem}
+.badges{display:flex;flex-wrap:wrap;gap:.3rem}
+.badges span{font-size:.75rem;background:var(--s2);border-radius:4px;padding:.1rem .45rem}
+.badges .canon{border:1px solid var(--gris)}
+.aviso,.alerta{border:1px solid var(--oro);background:#d4af3718;border-radius:6px;padding:.6rem .8rem}
+.note{font-size:.9rem;border-top:1px solid var(--borde);padding-top:.5rem;color:#d1d5db}
+.link{align-self:flex-start;background:none}
+.lameta{text-align:center;padding:2.5rem 1rem;border:2px solid var(--oro);border-radius:10px;background:linear-gradient(135deg,#43262d,var(--s1))}
+.lameta span{color:var(--oro);font-weight:600}
+.lameta h2{font-size:clamp(2.2rem,6vw,4rem)}
+.guia h2{margin:1.2rem 0 .5rem}
+.guia ul{padding-left:1.2rem}
+.guia dt{font-weight:600;margin-top:.5rem}
+.guia dd{color:var(--gris)}
+.btn input{display:block;max-width:220px;font-size:.8rem;border:0;padding:0}
+#arriba{position:fixed;right:1rem;bottom:1rem;background:var(--rojo);border-radius:50%;width:3rem;height:3rem;display:none;z-index:6}
+#arriba.on{display:block}
+dialog{margin:auto;max-width:24rem;background:var(--s2);color:var(--txt);border:1px solid var(--rojo);border-radius:10px;padding:1.2rem}
+dialog p{margin-bottom:1rem}
+dialog::backdrop{background:#000a}

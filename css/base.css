@@ -1,0 +1,10 @@
+/* Variables, reset y tipografía */
+:root{color-scheme:dark;--bg:#161920;--s1:#1f242e;--s2:#272d39;--borde:#303746;--rojo:#9e2a2f;--rojo2:#b5353b;--rojo-claro:#dc7378;--foco:#a98a91;--oro:#d4af37;--gris:#9ca3af;--txt:#f3f4f6}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--txt);font:400 16px/1.5 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.1}
+button,input,select,.btn{font:inherit;color:var(--txt);background:var(--s2);border:1px solid var(--borde);border-radius:6px;padding:.4rem .75rem}
+button,.btn,summary,label.head{cursor:pointer}
+input[type=checkbox]{accent-color:var(--rojo);width:1.05rem;height:1.05rem}
+:focus-visible{outline:2px solid var(--foco);outline-offset:2px}

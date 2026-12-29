@@ -1,0 +1,24 @@
+/* Banner, navegación, grilla y responsive */
+.wrap{max-width:1180px;margin:auto;padding:0 1rem}
+.hero{position:relative;min-height:clamp(300px,40vw,500px);display:flex;align-items:flex-end;padding-bottom:1.5rem}
+#banner{position:absolute;inset:0;background-color:var(--bg);
+  background-image:url(../assets/banner.jpg),linear-gradient(135deg,#4a2429,var(--bg) 75%); /* 2ª capa: respaldo */
+  background-size:cover;background-position:center}
+#banner::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#161920b3 72%,var(--bg))}
+.hero .wrap{position:relative;width:100%}
+h1{font-size:clamp(2.6rem,8vw,5.5rem)}
+.hero h1,.hero p{text-shadow:0 2px 8px #000,0 0 24px #000}
+.hero p{max-width:60ch}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid #9e2a2f80;padding:.5rem 0}
+.tabs{display:flex;gap:.4rem;overflow-x:auto;padding:2px}
+.tabs button{white-space:nowrap}
+.tabs [aria-selected=true]{background:var(--rojo);border-color:var(--rojo)}
+.acciones{display:flex;gap:.5rem}
+.barra{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:.4rem;font-size:.85rem}
+#progreso{display:flex;gap:1rem;flex:1 1 300px}
+#progreso>div{flex:1;max-width:320px}
+#contenido{scroll-margin-top:110px;padding-top:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:.9rem;margin:1rem 0}
+.alerta,.lameta,.guia,.vacio{grid-column:1/-1}
+footer{display:flex;flex-wrap:wrap;gap:.6rem;padding:1.5rem 0 5rem}
+@media(max-width:560px){.barra{font-size:.75rem}#progreso{gap:.5rem}.hero{min-height:280px}.acciones{width:100%}.acciones button{flex:1}#contenido{scroll-margin-top:160px}.card{scroll-margin-top:170px}}
